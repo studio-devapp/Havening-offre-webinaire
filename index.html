@@ -57,7 +57,7 @@ hr.sep   { border:none; border-top:1px solid var(--border); margin:0; }
 ============================================================ */
 h1 {
   font-family: var(--poppins);
-  font-size: clamp(2.2rem, 5vw, 3.1rem);
+  font-size: clamp(1.9rem, 4.5vw, 2.8rem);
   font-weight: 800;
   line-height: 1.1;
   color: var(--ink);
@@ -69,8 +69,11 @@ h1 .hl {
   background: var(--accent-bg);
   color: var(--accent);
   border-radius: 8px;
-  padding: 0 8px 2px;
-  display: inline;
+  padding: 2px 10px 4px;
+  display: inline-block;
+  margin-top: 12px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 h2 {
@@ -529,7 +532,8 @@ footer { background: var(--ink); padding: 44px 0 28px; }
     <span class="eyebrow rv">Pour les thérapeutes et coachs déjà certifiés</span>
 
     <h1 class="rv">
-      Intégrez le Havening® 
+      Intégrez le Havening®
+      <br/>
       <span class="hl">à votre pratique d'accompagnement.</span>
     </h1>
 
@@ -551,7 +555,7 @@ footer { background: var(--ink); padding: 44px 0 28px; }
       <div class="offre-body">
         <span class="offre-prix">−100 €</span> pour l'achat conjoint des Niveaux 1 + 2.
       </div>
-      <div class="offre-deadline">Offre valable jusqu'au 14 septembre à 20h30.</div>
+      <div class="offre-deadline">Offre valable jusqu'au 19 septembre à 20h30.</div>
     </div>
 
     <!-- Preuve courte — avant la VSL -->
